@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|d:\\suli\\vizsga\\console\\pilot\\forrasok\\pilots_gui\\pilots_gui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|solutionrelative:pilots_gui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|d:\\suli\\vizsga\\console\\pilot\\forrasok\\pilots_gui\\pilots_gui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|solutionrelative:pilots_gui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|d:\\suli\\vizsga\\console\\pilot\\forrasok\\pilots_gui\\pilots_gui\\pilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DF67BC8-0346-408D-B4DE-9FC8A24DC783}|Pilots_GUI\\Pilots_GUI.csproj|solutionrelative:pilots_gui\\pilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pilots_GUI\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Pilots_GUI\\AppDbContext.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\AppDbContext.cs",
+              "RelativeToolTip": "Pilots_GUI\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:19.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pilot.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\Pilot.cs",
+              "RelativeDocumentMoniker": "Pilots_GUI\\Pilot.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\Pilot.cs",
+              "RelativeToolTip": "Pilots_GUI\\Pilot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T10:33:58.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Pilots_GUI\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "Pilots_GUI\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T10:33:43.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Pilots_GUI\\MainWindow.xaml",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\pilot\\forrasok\\Pilots_GUI\\Pilots_GUI\\MainWindow.xaml*",
+              "RelativeToolTip": "Pilots_GUI\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-02T10:33:43.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

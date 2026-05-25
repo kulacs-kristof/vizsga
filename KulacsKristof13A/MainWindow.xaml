@@ -1,0 +1,85 @@
+﻿<Window x:Class="KulacsKristof13A.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KulacsKristof13A"
+        mc:Ignorable="d"
+        Title="Túraútvonalak" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" MinWidth="500"/>
+            <ColumnDefinition Width="*" MinWidth="300"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0" Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="6*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0">
+                <DockPanel>
+                    <TextBlock Text="Hegység:" Margin="6"/>
+                    <ComboBox Margin="6" x:Name="cboPlace">
+                    </ComboBox>
+                </DockPanel>
+
+                <DataGrid Name="dgMountain"  Height="350" AutoGenerateColumns="False" IsReadOnly="True"
+                      SelectionChanged="dgMountains_SelectionChanged">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Indulás" Width="*" Binding="{Binding Start}"/>
+                        <DataGridTextColumn Header="Cél" Width="*" Binding="{Binding End}"/>
+                        <DataGridTextColumn Header="Nehézség" Width="*" Binding="{Binding Difficulty}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" >
+                <Button Name="btnNewMountain" Content="Új" Width="80" Margin="5"
+                        Click="btnNewMountain_Click"/>
+                <Button Name="btnDeleteMountain" Content="Törlés" Width="80" Margin="5"
+                        Click="btnDeleteMountain_Click"/>
+                <Button Name="btnModifyMountain" Content="Módosítás" Width="80" Margin="5"
+                        Click="btnModifyMountain_Click"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Column="1" Margin="10">
+            <GroupBox Name="grpMountainDetails" Header="Túraútvonal adatai" Margin="0,0,0,20" IsEnabled="False">
+                <StackPanel>
+                    <TextBlock Text="Hegység:"/>
+                    <ComboBox
+                    SelectedValue="{Binding Place}"/>
+                    <TextBlock Text="Indulás helye:"/>
+                    <TextBox Text="{Binding Start}" />
+                    <TextBlock Text="Cél helye:"/>
+                    <TextBox Text="{Binding End}"/>
+                    <TextBlock Text="Távolság (km):"/>
+                    <TextBox Text="{Binding Lenght}"/>
+                    <TextBlock Text="Szintkülönbség (m):"/>
+                    <TextBox Text="{Binding Ascent}"/>
+                    <TextBlock Text="Nehézség (1-5):"/>
+                    <TextBox Text="{Binding Difficulty}"/>
+
+                    <!--<RadioButton GroupName="Difficulty" Content="1" Margin="0,2,0,0"
+                                 />
+                    <RadioButton GroupName="Difficulty" Content="2" Margin="0,2,0,0"
+                                 />
+                    <RadioButton GroupName="Difficulty" Content="3" Margin="0,2,0,0"
+                                 />
+                    <RadioButton GroupName="Difficulty" Content="4" Margin="0,2,0,0"
+                                 />
+                    <RadioButton GroupName="Difficulty" Content="5" Margin="0,2,0,0"
+                                 />-->
+
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0" HorizontalAlignment="Center">
+                        <Button Name="btnSaveMountain" Content="Mentés" Margin="10, 0, 10, 0" Width="80" Click="btnSaveMountain_Click"/>
+                        <Button Name="btnCancelMountain" Content="Mégsem" Margin="10, 0, 10, 0" Width="80" Click="btnCancelMountain_Click"/>
+                    </StackPanel>
+                    <Label Name="lblErrorMessage" Foreground="Red" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+    </Grid>
+</Window>

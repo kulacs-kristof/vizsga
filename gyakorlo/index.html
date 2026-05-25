@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Á.L.B. Ingatlanügynökség</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    body { background-color: #f8f9fa; }
+    .start-page {
+      min-height: 100vh;
+      background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .start-page h1 { color: #fff; text-shadow: 2px 2px 6px #000; margin-top: 2rem; }
+    .start-page .btn-row { margin-top: 60vh; width: 100%; }
+    .navbar-nav .nav-link.active-page { color: rgb(71,71,150) !important; font-weight: bold; }
+    .card-header { color: rgb(217,243,240); background-color: #6c757d; }
+    .container-app { background-color: rgb(217,243,240); min-height: 100vh; }
+    .table img { max-height: 80px; }
+    .error-alert { background-color: #f8d7da; border: 1px solid #f5c2c7; color: #842029; padding: 1rem; border-radius: 4px; display: flex; justify-content: space-between; }
+    nav a { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+    const API_BASE = 'https://cluster.jedlik.eu/ingatlanwebapi';
+
+    // ---- Navigation ----
+    function NavBar({ page, setPage }) {
+      return (
+        <nav className="navbar navbar-expand-md navbar-light d-none d-md-block bg-light">
+          <div className="container-fluid">
+            <div className="collapse navbar-collapse">
+              <ul className="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li className="nav-item">
+                  <a className={`nav-link ${page === 'home' ? 'active-page' : ''}`} onClick={() => setPage('home')}>Kezdőlap</a>
+                </li>
+                <li className="nav-item">
+                  <a className={`nav-link ${page === 'offers' ? 'active-page' : ''}`} onClick={() => setPage('offers')}>Ingatlan kínálat</a>
+                </li>
+                <li className="nav-item">
+                  <a className={`nav-link ${page === 'newad' ? 'active-page' : ''}`} onClick={() => setPage('newad')}>Hirdetés feladása</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      );
+    }
+
+    // ---- Home Page ----
+    function HomePage({ setPage }) {
+      return (
+        <div className="start-page w-100">
+          <h1 className="text-center pt-4">Á.L.B. Ingatlanügynöség</h1>
+          <div className="row btn-row px-4">
+            <div className="col-12 col-sm-6 text-center mb-3">
+              <button className="btn btn-primary w-75" onClick={() => setPage('offers')}>Nézze meg kínálatunkat!</button>
+            </div>
+            <div className="col-12 col-sm-6 text-center mb-3">
+              <button className="btn btn-primary w-75" onClick={() => setPage('newad')}>Hirdessen nálunk!</button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    // ---- Offers Page ----
+    function OffersPage() {
+      const [ingatlanok, setIngatlanok] = useState([]);
+      const [loading, setLoading] = useState(true);
+
+      useEffect(() => {
+        fetch(`${API_BASE}/api/ingatlan`)
+          .then(r => r.json())
+          .then(data => { setIngatlanok(data); setLoading(false); })
+          .catch(() => setLoading(false));
+      }, []);
+
+      if (loading) return <div className="text-center p-5"><div className="spinner-border" /></div>;
+
+      return (
+        <div className="container-fluid p-4">
+          <h2 className="text-center mb-4">Ajánlataink</h2>
+          <div className="table-responsive">
+            <table className="table table-striped table-bordered">
+              <thead className="table-dark">
+                <tr>
+                  <th>Kategória</th>
+                  <th>Leírás</th>
+                  <th>Hirdetés dátuma</th>
+                  <th>Tehermentes</th>
+                  <th>Fénykép</th>
+                </tr>
+              </thead>
+              <tbody>
+                {ingatlanok.map(i => (
+                  <tr key={i.id}>
+                    <td>{i.kategoriaNev || i.kategoria}</td>
+                    <td>{i.leiras}</td>
+                    <td>{i.hirdetesDatuma}</td>
+                    <td>{i.tehermentes ? 'Igen' : 'Nem'}</td>
+                    <td>{i.kepUrl ? <img src={i.kepUrl} alt="" style={{maxHeight:'80px',maxWidth:'120px'}} /> : ''}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      );
+    }
+
+    // ---- New Ad Page ----
+    function NewAdPage({ setPage }) {
+      const today = new Date().toISOString().split('T')[0];
+      const [kategoriak, setKategoriak] = useState([]);
+      const [kategoriaId, setKategoriaId] = useState('');
+      const [leiras, setLeiras] = useState('');
+      const [tehermentes, setTehermentes] = useState(true);
+      const [kepUrl, setKepUrl] = useState('');
+      const [error, setError] = useState('');
+
+      useEffect(() => {
+        fetch(`${API_BASE}/api/kategoriak`)
+          .then(r => r.json())
+          .then(data => setKategoriak(data))
+          .catch(() => {});
+      }, []);
+
+      const handleSubmit = async () => {
+        setError('');
+        const body = {
+          kategoriaId: parseInt(kategoriaId),
+          leiras,
+          hirdetesDatuma: today,
+          tehermentes,
+          kepUrl
+        };
+        try {
+          const res = await fetch(`${API_BASE}/api/ujingatlan`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body)
+          });
+          if (res.ok) {
+            setPage('offers');
+          } else {
+            const msg = await res.text();
+            setError(`Http failure response for ${API_BASE}/api/ujingatlan: ${res.status} ${res.statusText}`);
+          }
+        } catch (e) {
+          setError(e.message);
+        }
+      };
+
+      return (
+        <div className="container p-4">
+          <h2 className="text-center mb-4">Új hirdetés elküldése</h2>
+          <div className="row">
+            <div className="offset-lg-3 offset-md-2 col-lg-6 col-md-8 col-12">
+              <div className="mb-3">
+                <label className="form-label" style={{color:'rgb(71,71,150)'}}>Ingatlan kategóriája</label>
+                <select className="form-select" value={kategoriaId} onChange={e => setKategoriaId(e.target.value)}>
+                  <option value="">Kérem válasszon</option>
+                  {kategoriak.map(k => (
+                    <option key={k.id} value={k.id}>{k.megnevezes || k.nev}</option>
+                  ))}
+                </select>
+              </div>
+              <div className="mb-3">
+                <label className="form-label" style={{color:'rgb(71,71,150)'}}>Hirdetés dátuma</label>
+                <input type="date" className="form-control" value={today} readOnly />
+              </div>
+              <div className="mb-3">
+                <label className="form-label" style={{color:'rgb(71,71,150)'}}>Ingatlan leírása</label>
+                <textarea className="form-control" rows="3" value={leiras} onChange={e => setLeiras(e.target.value)} />
+              </div>
+              <div className="form-check mb-3">
+                <input className="form-check-input" type="checkbox" id="tehermentes"
+                  checked={tehermentes} onChange={e => setTehermentes(e.target.checked)} />
+                <label className="form-check-label" htmlFor="tehermentes" style={{color:'rgb(71,71,150)'}}>Tehermentes ingatlan</label>
+              </div>
+              <div className="mb-3">
+                <label className="form-label" style={{color:'rgb(71,71,150)'}}>Fénykép az ingatlanról</label>
+                <input type="url" className="form-control" value={kepUrl} onChange={e => setKepUrl(e.target.value)} />
+              </div>
+              <div className="mb-3 text-center">
+                <button className="btn btn-primary px-5" onClick={handleSubmit}>Küldés</button>
+              </div>
+              {error && (
+                <div className="error-alert">
+                  <span><strong>{error}</strong></span>
+                  <span style={{cursor:'pointer'}} onClick={() => setError('')}>✕</span>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    // ---- App ----
+    function App() {
+      const [page, setPage] = useState('home');
+
+      return (
+        <div className="container-app">
+          <NavBar page={page} setPage={setPage} />
+          {page === 'home' && <HomePage setPage={setPage} />}
+          {page === 'offers' && <OffersPage />}
+          {page === 'newad' && <NewAdPage setPage={setPage} />}
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>

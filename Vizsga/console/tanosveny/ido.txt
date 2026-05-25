@@ -1,0 +1,2 @@
+konzol: 35p
+wpf: 

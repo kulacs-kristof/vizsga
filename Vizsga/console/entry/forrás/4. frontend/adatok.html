@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Örökbefogadási Űrlap</title>
+    <style>
+        .modal {
+            font-family: Arial, sans-serif;
+            display: block;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding-top: 60px;
+        }
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 50%;
+            border-radius: 5px;
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .close:hover,
+        .close:focus {
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .error-message {
+            color: red;
+            margin-top: 12px;
+            font-weight: bold;
+            text-align: center;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100px;
+            margin: 0 auto;
+            display: block;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        h2 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div id="myModal" class="modal">
+
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Örökbefogadó adatai</h2>
+    <form>
+        <div class="form-group">
+            <label for="name">Név:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="mobile">Telefonszám:</label>
+            <input type="text" id="mobile" name="mobile" required>
+        </div>
+        <button type="submit" onclick="">Rögzítés</button>
+        <div class="error-message">
+            Kérem adja meg a hiányzó adatokat!
+        </div>
+    </form>
+  </div>
+
+    <script>
+        document.querySelector("span.close").addEventListener("click", () => {
+            window.location.href='kutyak.html';
+        })
+        document.querySelector("button").addEventListener("click", () => {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var mobile = document.getElementById("mobile").value;
+            if (name === "" || email === "" || mobile === "") {
+                return;
+            }
+            alert("Köszönjük a jelentkezést!");
+            window.location.href = "kutyak.html";
+        });
+    </script>
+</div>
+
+
+</body>
+</html>

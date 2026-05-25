@@ -1,0 +1,115 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="images\almaspite.jpg" />
+    <None Remove="images\bigmac.jpg" />
+    <None Remove="images\chicken_mcnugget.jpg" />
+    <None Remove="images\cocacolanagy.jpg" />
+    <None Remove="images\CrispyWrapBundas.jpg" />
+    <None Remove="images\duplasajtburger.jpg" />
+    <None Remove="images\ep_sajtfalatok.jpg" />
+    <None Remove="images\fanta_zero.jpg" />
+    <None Remove="images\flurry_m-m.jpg" />
+    <None Remove="images\hamburger.jpg" />
+    <None Remove="images\KBurgonya.jpg" />
+    <None Remove="images\kozepesburgonya.jpg" />
+    <None Remove="images\mcchicken.jpg" />
+    <None Remove="images\mcfreeze_csokis.jpg" />
+    <None Remove="images\McFreeze_Karamell.jpg" />
+    <None Remove="images\McFreeze_meggyes.jpg" />
+    <None Remove="images\PistachioDream.jpg" />
+    <None Remove="images\Sajtburger.jpg" />
+    <None Remove="images\SajtburgerFresh.jpg" />
+    <None Remove="images\sajtosmcroyal.jpg" />
+    <None Remove="images\shake_csokis.jpg" />
+    <None Remove="images\shake_vanilias.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="images\almaspite.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\bigmac.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\chicken_mcnugget.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\cocacolanagy.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\CrispyWrapBundas.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\duplasajtburger.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\ep_sajtfalatok.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\fanta_zero.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\flurry_m-m.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\hamburger.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\KBurgonya.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\kozepesburgonya.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\mcchicken.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\mcfreeze_csokis.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\McFreeze_Karamell.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\McFreeze_meggyes.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\PistachioDream.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\Sajtburger.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\SajtburgerFresh.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\sajtosmcroyal.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\shake_csokis.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\shake_vanilias.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="etlap.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+﻿<Window x:Class="Tanosvenyek_GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Tanosvenyek_GUI"
+        mc:Ignorable="d"
+        Title="Tanösvények" Height="450" Width="700">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition Height="6*"/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Label Content="Város:" Grid.Row="0" Grid.Column="1" Margin="0 5 0 0"/>
+        <ComboBox Grid.Row="0" Grid.Column="1" Margin="40 0 0 0" Width="200" Height="40" Name="cmbVaros"/>
+        <DataGrid Margin="0 10 0 10" Grid.Row="1" Grid.ColumnSpan="3" AutoGenerateColumns="False" Name="grdTanosveny">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Id" Width="220" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Név" Width="260" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Hossz (km)" Width="220" Binding="{Binding }"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Label FontWeight="Bold" Content="Idő:" Grid.Row="2" Grid.Column="1" Margin="0 5 0 0"/>
+        <TextBox FontWeight="Bold" Grid.Row="2" Grid.Column="1" Width="120" Height="20" Name="txtbIdo"/>
+        
+        <Label FontWeight="Bold" Content="Állomások száma:" Grid.Row="3" Grid.Column="1" Margin="0 5 0 0"/>
+        <TextBox FontWeight="Bold" Grid.Row="3" Grid.Column="1" Width="100" Height="20" Margin="120 0 0 0" Name="txtbAllomas"/>
+        
+        <Label FontWeight="Bold" Content="Vezetés igen=nem:" Grid.Row="4" Grid.Column="1" Margin="0 5 0 0"/>
+        <TextBox FontWeight="Bold" Grid.Row="4" Grid.Column="1" Width="80" Height="20" Margin="130 0 0 0" Name="txtbVezetes"/>
+    </Grid>
+</Window>

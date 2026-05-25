@@ -1,0 +1,100 @@
+﻿<Window x:Class="Konferencia.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Konferencia"
+        mc:Ignorable="d"
+        Title="Konferencia központ" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="500"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+        
+        <Label Grid.Row="0" Grid.Column="0" Margin="5" Content="Események:" FontSize="20" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        <Button Grid.Row="0" Grid.Column="0" Margin="5" Content="+" FontSize="20" Width="30" Height="30" HorizontalAlignment="Right" VerticalContentAlignment="Center" Click="Esemenyek_Add"/>
+
+        <Label Grid.Row="0" Grid.Column="1" Margin="5" Content="Termek:" FontSize="20" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        <Button Grid.Row="0" Grid.Column="1" Margin="5" Content="+" FontSize="20" Width="30" Height="30" HorizontalAlignment="Right" VerticalContentAlignment="Center" Click="Termek_Add"/>
+
+        <DataGrid x:Name="Esemenyek_DataGrid" Grid.Row="1" Grid.Column="0" Margin="5" AutoGenerateColumns="False" IsReadOnly="True" Grid.RowSpan="2">
+            <DataGrid.Columns>
+                <DataGridTemplateColumn Header="Művelet">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button Name="btnModify" Tag="{Binding}" Click="Esemeny_Modify">
+                                    <Button.Content>
+                                        <Image Source="/Icons/modify.png" Width="20"/>
+                                    </Button.Content>
+                                </Button>
+                                <Button Name="btnDelete" Tag="{Binding}" Click="Esemeny_Delete">
+                                    <Button.Content>
+                                        <Image Source="/Icons/delete.png" Width="20"/>
+                                    </Button.Content>
+                                </Button>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Előadó" Binding="{Binding Performer}" Width="*"/>
+                <DataGridTextColumn Header="Cím" Binding="{Binding Title}" Width="*"/>
+                <DataGridTextColumn Header="Terem" Binding="{Binding Room.Name}" Width="*"/>
+                <DataGridTextColumn Header="Kezdés" Binding="{Binding StartTime}" Width="*"/>
+                <DataGridTextColumn Header="Hossz" Binding="{Binding Lenght}" Width="*"/>
+
+            </DataGrid.Columns>
+        </DataGrid>
+        <DataGrid x:Name="Termek_DataGrid" Grid.Row="1" Grid.Column="1" Margin="5" AutoGenerateColumns="False" IsReadOnly="True" Height="170">
+            <DataGrid.Columns>
+                <DataGridTemplateColumn Header="Művelet">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button Name="btnModify" Tag="{Binding}" Click="Terem_Modify">
+                                    <Button.Content>
+                                        <Image Source="/Icons/modify.png" Width="20"/>
+                                    </Button.Content>
+                                </Button>
+                                <Button Name="btnDelete" Tag="{Binding}" Click="Terem_Delete">
+                                    <Button.Content>
+                                        <Image Source="/Icons/delete.png" Width="20"/>
+                                    </Button.Content>
+                                </Button>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="*"/>
+                <DataGridTextColumn Header="Terem neve" Binding="{Binding Name}" Width="6*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <GroupBox x:Name="gbTerem" Header="Új résztvevő/Módosítás" Grid.Row="3" Grid.Column="1" Margin="5" Padding="5" VerticalAlignment="Top" Visibility="Hidden">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="4*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Label Margin="5" Grid.Row="0" Grid.Column="0" Content="Név:" FontWeight="Bold" Width="100" VerticalAlignment="Center"/>
+                <TextBox Margin="5" Grid.Row="0" Grid.Column="1" x:Name="txtName" Width="200" Text="{Binding Name}"/>
+                <Label Margin="5" Grid.Row="1" Grid.Column="0" Content="Kapacitás:" FontWeight="Bold" Width="100" VerticalAlignment="Center"/>
+                <TextBox Margin="5" Grid.Row="1" Grid.Column="1" x:Name="txtCapacity" Width="200" Text="{Binding Capacity}"/>
+                <Button Margin="5" Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2" x:Name="Button_Resztvevo_Save" Content="Mentés" Width="100" HorizontalAlignment="Left" Click="Button_Resztvevo_Save_Click"/>
+                <Button Margin="5" Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2" x:Name="Button_Resztvevo_Cancel" Content="Mégse" Width="100" HorizontalAlignment="Left" Click="Button_Resztvevo_Cancel_Click"/>
+            </Grid>
+        </GroupBox>
+    </Grid>
+</Window>

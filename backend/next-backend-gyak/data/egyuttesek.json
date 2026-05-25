@@ -1,0 +1,17 @@
+[
+    {
+        "_id": 1,
+        "nev": "KFT",
+        "alapitva": 1981
+    },
+    {
+        "_id": 2,
+        "nev": "AWS",
+        "alapitva": 2006
+    },
+    {
+        "_id": 3,
+        "nev": "TNT",
+        "alapitva": 1994
+    }
+]

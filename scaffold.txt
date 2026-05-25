@@ -1,0 +1,5 @@
+Scaffold-DbContext "server=localhost;port=3306;database=adatbazisnev;user=root;password=;" MySql.EntityFrameworkCore -OutputDir Models -Context AppDbContext -f
+
+add-migration init
+script-migration
+update-database

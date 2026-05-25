@@ -1,0 +1,20 @@
+  <q-dialog v-model="s.app.showAdoptDialog" persistent @show="ShowDialog()">
+    <q-card style="width: 60vw; min-width: 300px">
+      <q-card-section class="row items-center justify-end relative-position" style="height: 50px">
+        <div class="absolute-center text-h6 text-center q-mt-sm">Örökbefogadó adatai</div>
+        <q-btn dense flat icon="close" round @click="s.app.showAdoptDialog = false" />
+      </q-card-section>
+      <q-form class="q-pa-md" @submit="Submit()">
+        <div class="row">
+          <div class="col-12 q-gutter-md">
+            <q-input id="nameF" v-model="s.app.dummy" filled label="Név" lazy-rules type="text" />
+            <q-input id="emailF" v-model="s.app.dummy" filled label="Email" lazy-rules type="text" />
+            <q-input id="mobileF" v-model="s.app.dummy" filled label="Telefonszám" lazy-rules type="text" />
+            <div class="row justify-center">
+              <q-btn class="q-mr-md" color="green" label="Rögzítés" no-caps type="submit" />
+            </div>
+          </div>
+        </div>
+      </q-form>
+    </q-card>
+  </q-dialog>

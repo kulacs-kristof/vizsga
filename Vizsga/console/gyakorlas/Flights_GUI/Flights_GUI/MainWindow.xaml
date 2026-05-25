@@ -1,0 +1,55 @@
+﻿<Window x:Class="Flights_GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Flights_GUI"
+        mc:Ignorable="d"
+        Title="Repülő járatok" Height="450" Width="750" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="4*"/>
+            <RowDefinition Height="10*"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Szűrés" Grid.Column="1" Margin="2 10 2 5">
+            <Grid Margin="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*"/>
+                    <ColumnDefinition Width="5*"/>
+                    <ColumnDefinition Width="4*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Label Content="Célállomás:" FontWeight="Bold" Grid.Row="0" Grid.Column="0"/>
+                <Label Content="Légitársaság:" FontWeight="Bold" Grid.Row="1" Grid.Column="0"/>
+
+                <TextBox Name="txtbDest" Grid.Column="1" Grid.Row="0" Height="25"/>
+                <ComboBox Name="cmbAirline" Grid.Column="1" Grid.Row="1" Height="25" DisplayMemberPath="Name" SelectedValuePath="Id"/>
+
+                <Button Content="Keresés" Grid.RowSpan="2" Grid.Column="2" Width="100" Height="50" Click="Button_Click"/>
+            </Grid>
+        </GroupBox>
+
+        <DataGrid Grid.Row="1" Grid.ColumnSpan="3" Margin="10" Name="grdFlights" AutoGenerateColumns="False" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Id" Width="30*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Célállomás" Width="120*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Légitársaság" Width="120*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Kapu" Width="100*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Dátum" Width="130*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Hossz (óra)" Width="70*" Binding="{Binding }"/>
+                <DataGridTextColumn Header="Ár" Width="110*" Binding="{Binding }"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

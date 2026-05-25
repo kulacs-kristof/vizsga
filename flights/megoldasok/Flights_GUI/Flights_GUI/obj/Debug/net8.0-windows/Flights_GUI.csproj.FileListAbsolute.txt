@@ -1,0 +1,345 @@
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.exe
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.deps.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.runtimeconfig.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.pdb
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Google.Protobuf.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Humanizer.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.Data.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.EntityFrameworkCore.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ZstdSharp.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.AssemblyReference.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.g.cs
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\App.g.cs
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.lref
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.baml
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.g.resources
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.GeneratedMSBuildEditorConfig.editorconfig
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfoInputs.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfo.cs
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.CoreCompileInputs.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_.1BE78B15.Up2Date
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\refint\Flights_GUI.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.pdb
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.genruntimeconfig.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\ref\Flights_GUI.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.exe
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.deps.json
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.runtimeconfig.json
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.pdb
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.EntityFrameworkCore.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.AssemblyReference.cache
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.cache
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.lref
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.g.resources
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfoInputs.cache
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfo.cs
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.CoreCompileInputs.cache
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_.1BE78B15.Up2Date
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\refint\Flights_GUI.dll
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.pdb
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.genruntimeconfig.cache
+C:\Users\kulac\Downloads\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\ref\Flights_GUI.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.exe
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.deps.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.runtimeconfig.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Flights_GUI.pdb
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\MySql.EntityFrameworkCore.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.AssemblyReference.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.lref
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.g.resources
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfoInputs.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.AssemblyInfo.cs
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.CoreCompileInputs.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_.1BE78B15.Up2Date
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\refint\Flights_GUI.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.pdb
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.genruntimeconfig.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\ref\Flights_GUI.dll

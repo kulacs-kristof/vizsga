@@ -1,0 +1,11 @@
+
+beszúrandó kép: katasztrofa.jpg
+kép helyettesítő szöveg: katasztrofa
+kép címe: Katasztrófaelhárítás és mentés
+
+Katasztrófaelhárítás és mentés
+Vészhelyzetekben a drónok életmentő szerepet tölthetnek be. Eljuthatnak olyan területekre, amelyek az emberek számára 
+veszélyesek vagy hozzáférhetetlenek. Segíthetnek eltűnt személyek felkutatásában, a károk felmérésében, és még gyorsabbá tehetik 
+a mentési folyamatokat.
+
+link: https://dron.hrp.hu/enterprise-dronok/dronok-szemelyi-vagyonvedelemben

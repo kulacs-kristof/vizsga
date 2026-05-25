@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|d:\\suli\\vizsga\\console\\jaratok\\flights_console\\flights_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|d:\\suli\\vizsga\\console\\jaratok\\flights_console\\flights_console\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|d:\\suli\\vizsga\\console\\jaratok\\flights_console\\flights_console\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|d:\\suli\\vizsga\\console\\jaratok\\flights_console\\flights_console\\airlines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\airlines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|d:\\suli\\vizsga\\console\\jaratok\\flights_console\\flights_console\\flights.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1084016-C44A-4F4B-ACEC-6265816B4392}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\flights.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "airlines.json",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\airlines.json",
+              "RelativeDocumentMoniker": "Flights_Console\\airlines.json",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\airlines.json",
+              "RelativeToolTip": "Flights_Console\\airlines.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T20:21:26.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Airline.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Airline.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Airline.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Airline.cs",
+              "RelativeToolTip": "Flights_Console\\Airline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:21:17.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "flights.json",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\flights.json",
+              "RelativeDocumentMoniker": "Flights_Console\\flights.json",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\flights.json",
+              "RelativeToolTip": "Flights_Console\\flights.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T20:17:45.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Flight.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Flight.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Flight.cs",
+              "RelativeToolTip": "Flights_Console\\Flight.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:17:15.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Program.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Program.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\console\\jaratok\\Flights_Console\\Flights_Console\\Program.cs",
+              "RelativeToolTip": "Flights_Console\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwE8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:16:55.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

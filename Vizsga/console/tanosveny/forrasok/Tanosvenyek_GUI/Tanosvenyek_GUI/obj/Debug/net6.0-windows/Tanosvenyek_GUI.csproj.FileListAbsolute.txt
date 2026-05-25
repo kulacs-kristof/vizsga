@@ -1,0 +1,13 @@
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.csproj.AssemblyReference.cache
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\MainWindow.g.cs
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\App.g.cs
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI_MarkupCompile.cache
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI_MarkupCompile.lref
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\MainWindow.baml
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.g.resources
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.GeneratedMSBuildEditorConfig.editorconfig
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.AssemblyInfoInputs.cache
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.AssemblyInfo.cs
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.csproj.CoreCompileInputs.cache
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\refint\Tanosvenyek_GUI.dll
+D:\SULI\Vizsga\console\tanosveny\forrasok\Tanosvenyek_GUI\Tanosvenyek_GUI\obj\Debug\net6.0-windows\Tanosvenyek_GUI.pdb

@@ -1,0 +1,6 @@
+@Kilatok_backend_2023_junius_HostAddress = http://localhost:5199
+
+GET {{Kilatok_backend_2023_junius_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

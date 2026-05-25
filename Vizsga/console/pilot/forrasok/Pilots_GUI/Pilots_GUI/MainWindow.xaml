@@ -1,0 +1,46 @@
+﻿<Window x:Class="Pilots_GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pilots_GUI"
+        mc:Ignorable="d"
+        Title="Forma 1" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="6*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="4*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+        <DataGrid Name="grdPilot" AutoGenerateColumns="False" CanUserAddRows="False" Grid.RowSpan="6" Margin="3 10 5 5">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Id" Binding="{Binding Id}" Width="30"/>
+                <DataGridTextColumn Header="Név" Binding="{Binding Name}" Width="120"/>
+                <DataGridTextColumn Header="Nem" Binding="{Binding Gender}" Width="50"/>
+                <DataGridTextColumn Header="Szül. dátum" Binding="{Binding Birthdate, StringFormat=yyyy.MM.dd}" Width="100"/>
+                <DataGridTextColumn Header="Nemzet" Binding="{Binding Nation}" Width="90"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Name="btnDelete" Grid.Column="0" Grid.Row="6" Width="150" Height="40" Content="Töröl" Click="btnDelete_Click"/>
+        <GroupBox Header="Új pilóta" Grid.ColumnSpan="2" Grid.Column="1" Grid.RowSpan="5"/>
+        <Label Content="Név:" Grid.Column="1" Grid.Row="0" Margin="87 10 0 0"/>
+        <Label Content="Nem:" Grid.Column="1" Grid.Row="1" Margin="85 10 0 0"/>
+        <Label Content="Születési dátum:" Grid.Column="1" Grid.Row="2" Margin="30 10 0 0"/>
+        <Label Content="Nemzetiség:" Grid.Column="1" Grid.Row="3" Margin="50 10 0 0"/>
+        <Button Content="Mentés" Name="btnSave" Grid.Column="1" Grid.ColumnSpan="2" Grid.Row="4" Width="150" Height="40" Click="btnSave_Click"/>
+        
+        <TextBox Grid.Row="0" Grid.Column="2" Name="txtbName" Margin="5 15" Height="25"/>
+        <ComboBox Name="cmbGender" Grid.Column="2" Grid.Row="1" Width="150" Height="40" Margin="0 0 100 0"/>
+        <DatePicker Name="datepBirth" Grid.Column="2" Grid.Row="2" Width="200" Height="30" Margin="0 0 50 0"/>
+        <TextBox Grid.Row="3" Grid.Column="2" Name="txtbNation" Margin="5" Height="25"/>
+    </Grid>
+</Window>

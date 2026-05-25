@@ -1,0 +1,15 @@
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\GuestControlSys_Console.exe
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\entries.csv
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\GuestControlSys_Console.deps.json
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\GuestControlSys_Console.runtimeconfig.json
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\GuestControlSys_Console.dll
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\bin\Debug\net8.0\GuestControlSys_Console.pdb
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.GeneratedMSBuildEditorConfig.editorconfig
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.AssemblyInfoInputs.cache
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.AssemblyInfo.cs
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.csproj.CoreCompileInputs.cache
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.dll
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\refint\GuestControlSys_Console.dll
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.pdb
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\GuestControlSys_Console.genruntimeconfig.cache
+D:\SULI\Vizsga\console\entry\GuestControlSys_Console\GuestControlSys_Console\obj\Debug\net8.0\ref\GuestControlSys_Console.dll

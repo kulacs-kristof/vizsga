@@ -1,0 +1,5 @@
+D:\SULI\Vizsga\console\gyakorlas\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI.csproj.AssemblyReference.cache
+D:\SULI\Vizsga\console\gyakorlas\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\SULI\Vizsga\console\gyakorlas\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\App.g.cs
+D:\SULI\Vizsga\console\gyakorlas\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.cache
+D:\SULI\Vizsga\console\gyakorlas\Flights_GUI\Flights_GUI\obj\Debug\net8.0-windows\Flights_GUI_MarkupCompile.lref

@@ -1,0 +1,15 @@
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\Pilots_Console.exe
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\pilots.json
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\Pilots_Console.deps.json
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\Pilots_Console.runtimeconfig.json
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\Pilots_Console.dll
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\bin\Debug\net8.0\Pilots_Console.pdb
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.GeneratedMSBuildEditorConfig.editorconfig
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.AssemblyInfoInputs.cache
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.AssemblyInfo.cs
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.csproj.CoreCompileInputs.cache
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.dll
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\refint\Pilots_Console.dll
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.pdb
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\Pilots_Console.genruntimeconfig.cache
+D:\SULI\Vizsga\console\pilot\Pilots_Console\Pilots_Console\obj\Debug\net8.0\ref\Pilots_Console.dll

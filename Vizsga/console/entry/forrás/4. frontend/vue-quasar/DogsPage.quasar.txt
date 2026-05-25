@@ -1,0 +1,32 @@
+  <q-page class="q-py-md q-px-xl">
+    <div class="row justify-center">
+      <q-select
+        id="shelterField"
+        v-model="s.app.dummy"
+        emit-value
+        filled
+        label="Menhely"
+        map-options
+        option-label=""
+        option-value=""
+        :options="s.app.dummys"
+      />
+    </div>
+    <div class="row text-center">
+      <div class="col-sm-12 col-md-6 col-lg-4 q-pa-md">
+        <q-card class="q-ma-sm justify-center" style="width: 100%">
+          <div class="text-h5 text-orange-8 text-bold q-pt-md">Bodri</div>
+          <div class="text-h7">5 éves Labrador keverék</div>
+          <div class="rounded-borders q-pa-md">
+            <q-img loading="lazy" src="https://dogshelter.jedlik.cloud/api/image/1" style="border-radius: 20px" />
+          </div>
+          <div class="q-ma-md text-justify">Bodri egy energikus és barátságos ...</div>
+          <q-card-actions align="center">
+            <q-btn color="orange-8" no-caps>Örökbe fogadom</q-btn>
+          </q-card-actions>
+          <div class="text-h7 text-bold q-py-md">Menhely: Állatvédők Menhelye</div>
+        </q-card>
+      </div>
+    </div>
+    <AdoptDialog /> 
+  </q-page>

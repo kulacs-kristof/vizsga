@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|c:\\users\\kulac\\desktop\\vizsga\\backend\\movie stream api\\movie stream api\\migrations\\20260523093824_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8325AC-DB8C-4BD8-9501-5720199D6998}|Movie stream API\\Movie stream API.csproj|solutionrelative:movie stream api\\migrations\\20260523093824_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Controllers\\GenresController.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\Controllers\\GenresController.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Controllers\\GenresController.cs",
+              "RelativeToolTip": "Movie stream API\\Controllers\\GenresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ptpjhzfs.sql",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql",
+              "RelativeDocumentMoniker": "Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql",
+              "RelativeToolTip": "Movie stream API\\obj\\Debug\\net8.0\\ptpjhzfs.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-25T17:49:32.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260523093824_init.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Migrations\\20260523093824_init.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\Migrations\\20260523093824_init.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Migrations\\20260523093824_init.cs",
+              "RelativeToolTip": "Movie stream API\\Migrations\\20260523093824_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Program.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\Program.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Program.cs",
+              "RelativeToolTip": "Movie stream API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieContext.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\MovieContext.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\MovieContext.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\MovieContext.cs",
+              "RelativeToolTip": "Movie stream API\\MovieContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\WeatherForecast.cs",
+              "RelativeToolTip": "Movie stream API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Movie.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\Movie.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Movie.cs",
+              "RelativeToolTip": "Movie stream API\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Genre.cs",
+              "RelativeDocumentMoniker": "Movie stream API\\Genre.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\Vizsga\\backend\\Movie stream API\\Movie stream API\\Genre.cs",
+              "RelativeToolTip": "Movie stream API\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:49:32.136Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

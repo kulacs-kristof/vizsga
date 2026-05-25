@@ -1,0 +1,26 @@
+### Example API endpoint rest client tests
+
+### Get "Hello World" message
+GET http://localhost:3000
+
+### Get "Hello Jedlik" message, when name parameter [slug] is provided
+GET http://localhost:3000/Jedlik
+
+### Kérdezzük le az összes koncert dátumát, kapacitását és a kapcsolódó együttesek nevét,
+### Elsődleges- és idegen kulcsok ne jelenjenk meg a válaszban
+GET http://localhost:3000/api/koncertek
+
+### Kérdezzük le a felhasználó által rendelt jegyeket a felhasználó email címe alapján, a válaszban
+### jelenjen meg a koncert neve és dátuma, az együttes neve, a megrendelt jegyek száma,
+### de ne jelenjen meg a rendelés azonosítója
+GET http://localhost:3000/api/rendelesek/nits@jedlik.eu
+
+POST http://localhost:3000/api/rendeles
+
+{
+  "_id": 2,
+  "email": "nits@jedlik.eu",
+  "koncertId": 2,
+  "db": 2
+}
+  

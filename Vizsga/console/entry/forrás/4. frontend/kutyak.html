@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menhelyi Kutyák</title>
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        .shelter {
+            text-align: center;
+            font-size: 1.6rem;
+        }
+        .shelter select {
+            width: 260px;
+            padding: 6px;
+            box-sizing: border-box;
+            border: 1px solid #ff9800;
+            border-radius: 8px;
+            font-size: 1.2rem;
+        }
+
+        .cards {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            margin: 15px;
+            padding: 15px;
+            width: 300px;
+            text-align: center;
+            border: 2px solid #ff9800;
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .card h2 {
+            margin: 10px 0;
+            color: #ff5722;
+        }
+        .card p {
+            margin: 5px 0;
+            color: #555;
+        }
+        .card .description {
+            text-align: justify;
+        }
+        .card .info {
+            font-weight: bold;            
+        }
+        .button {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        .button:hover {
+            background-color: #e68900;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="shelter">
+            <label>Menhely: </label>
+            <select>
+                <option value="">Minden menhely</option>
+                <option value="1">Állatvédők Menhelye</option>
+                <option value="2">Mancs Otthon</option>
+                <option value="3">Kutyaparadicsom Menhely</option>
+            </select>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <h2>Bodri</h2>
+                <p class="info">5 éves Labrador keverék</p>
+                <img src="https://dogshelter.jedlik.cloud/api/image/1">
+                <p class="description">Bodri egy energikus és barátságos kutya, aki imád a szabadban lenni. Korábban egy vidéki gazdaságban élt, így nagyon szeret futkározni és játszani. Ideális családba, ahol sok figyelmet és szeretetet kaphat.</p>
+                <button class="button">Örökbe fogadom</button>
+                <p><strong>Menhely:</strong>Állatvédők Menhelye</p>
+            </div>
+
+            <div class="card">
+                <h2>Morzsi</h2>
+                <p class="info">3 éves Tacskó  keverék</p>
+                <img src="https://dogshelter.jedlik.cloud/api/image/2">
+                <p class="description">Morzsi egy aprócska, de annál határozottabb kutyus. Bár kicsi termetű, hatalmas szíve van, és rendkívül hűséges. Szeret sétálni, de leginkább az öledben érzi magát biztonságban.</p>
+                <button class="button">Örökbe fogadom</button>
+                <p><strong>Menhely:</strong>Állatvédők Menhelye</p>
+            </div>
+
+            <div class="card">
+                <h2>Liza</h2>
+                <p class="info">2 éves Border collie keverék</p>
+                <img src="https://dogshelter.jedlik.cloud/api/image/3">
+                <p class="description">Liza egy rendkívül intelligens és tanulékony kutya. Gyorsan alkalmazkodik új helyzetekhez, és imád feladatokat végrehajtani. Ideális sportos gazdiknak vagy aktív családoknak.</p>
+                <button class="button">Örökbe fogadom</button>
+                <p><strong>Menhely:</strong>Mancs Otthon</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.querySelector("button").addEventListener("click", () => {
+            window.location.href='adatok.html';
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+	{
+		"name": "Big Mac",
+		"picture_url": "images/bigmac.jpg",
+		"price": 1620
+	},
+	{
+		"name": "Sajtos McRoyal",
+		"picture_url": "images/sajtosmcroyal.jpg",
+		"price": 1400
+	},
+	{
+		"name": "Sajtburger fresh",
+		"picture_url": "images/SajtburgerFresh.jpg",
+		"price": 1530
+	},
+	{
+		"name": "Sajtburger",
+		"picture_url": "images/Sajtburger.jpg",
+		"price": 680
+	},
+	{
+		"name": "Hamburger",
+		"picture_url": "images/hamburger.jpg",
+		"price": 590
+	},
+	{
+		"name": "Dupla sajtburger",
+		"picture_url": "images/duplasajtburger.jpg",
+		"price": 1240
+	},
+	{
+		"name": "McWrap",
+		"picture_url": "images/CrispyWrapBundas.jpg",
+		"price": 1990
+	},
+	{
+		"name": "McChicken",
+		"picture_url": "images/mcchicken.jpg",
+		"price": 1400
+	},
+	{
+		"name": "Chicken McNuggets",
+		"picture_url": "images/chicken_mcnugget.jpg",
+		"price": 1330
+	},
+	{
+		"name": "Erős Pistás sajtfalatok",
+		"picture_url": "images/ep_sajtfalatok.jpg",
+		"price": 1290
+	},
+	{
+		"name": "McFlurry M&M's",
+		"picture_url": "images/flurry_m-m.jpg",
+		"price": 960
+	},
+	{
+		"name": "Pistachio dream",
+		"picture_url": "images/PistachioDream.jpg",
+		"price": 1290
+	},
+	{
+		"name": "McFreeze csokoládéízű öntettel",
+		"picture_url": "images/mcfreeze_csokis.jpg",
+		"price": 650
+	},
+	{
+		"name": "McFreeze meggyes öntettel",
+		"picture_url": "images/McFreeze_meggyes.jpg",
+		"price": 650
+	},
+	{
+		"name": "McFreeze karamellás öntettel",
+		"picture_url": "images/McFreeze_Karamell.jpg",
+		"price": 650
+	},
+	{
+		"name": "Forró almás pite",
+		"picture_url": "images/almaspite.jpg",
+		"price": 540
+	},
+	{
+		"name": "Vaníliaízű shake",
+		"picture_url": "images/shake_vanilias.jpg",
+		"price": 630
+	},
+	{
+		"name": "Csokoládéízű shake",
+		"picture_url": "images/shake_csokis.jpg",
+		"price": 630
+	},
+	{
+		"name": "Coca Cola",
+		"picture_url": "images/cocacolanagy.jpg",
+		"price": 680
+	},
+	{
+		"name": "Fanta",
+		"picture_url": "images/fanta_zero.jpg",
+		"price": 670
+	},
+	{
+		"name": "Közepes burgonya",
+		"picture_url": "images/kozepesburgonya.jpg",
+		"price": 890
+	},
+	{
+		"name": "Kis burgonya",
+		"picture_url": "images/KBurgonya.jpg",
+		"price": 710
+	}
+]

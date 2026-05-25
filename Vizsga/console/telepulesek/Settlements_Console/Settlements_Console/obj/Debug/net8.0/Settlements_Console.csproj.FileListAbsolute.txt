@@ -1,0 +1,15 @@
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\Settlements_Console.exe
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\settlements.json
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\Settlements_Console.deps.json
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\Settlements_Console.runtimeconfig.json
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\Settlements_Console.dll
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\bin\Debug\net8.0\Settlements_Console.pdb
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.GeneratedMSBuildEditorConfig.editorconfig
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.AssemblyInfoInputs.cache
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.AssemblyInfo.cs
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.csproj.CoreCompileInputs.cache
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.dll
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\refint\Settlements_Console.dll
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.pdb
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\Settlements_Console.genruntimeconfig.cache
+D:\SULI\Vizsga\console\telepulesek\Settlements_Console\Settlements_Console\obj\Debug\net8.0\ref\Settlements_Console.dll

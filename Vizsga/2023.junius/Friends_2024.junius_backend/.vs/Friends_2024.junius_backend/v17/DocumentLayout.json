@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\controllers\\seasonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\controllers\\seasonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\controllers\\episodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\controllers\\episodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\friendscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\friendscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\episode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\episode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|d:\\suli\\vizsga\\2023.junius\\friends_2024.junius_backend\\friends_2024.junius_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C449910-E3AC-4DB1-BCFE-C0B979D9BB2D}|Friends_2024.junius_backend\\Friends_2024.junius_backend.csproj|solutionrelative:friends_2024.junius_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeasonsController.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Controllers\\SeasonsController.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Controllers\\SeasonsController.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Controllers\\SeasonsController.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Controllers\\SeasonsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T18:04:13.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EpisodesController.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Controllers\\EpisodesController.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Controllers\\EpisodesController.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Controllers\\EpisodesController.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Controllers\\EpisodesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T18:01:40.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fcprqiox.sql ",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\obj\\Debug\\net8.0\\fcprqiox.sql",
+              "ToolTip": "fcprqiox.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-29T18:00:16.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260429175925_new.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Migrations\\20260429175925_new.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:59:25.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Program.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Program.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Program.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:55:30.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FriendsContext.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\FriendsContext.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\FriendsContext.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\FriendsContext.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\FriendsContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:45:58.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Episode.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Episode.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Episode.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Episode.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Episode.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:41:32.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Season.cs",
+              "DocumentMoniker": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Season.cs",
+              "RelativeDocumentMoniker": "Friends_2024.junius_backend\\Season.cs",
+              "ToolTip": "D:\\SULI\\Vizsga\\2023.junius\\Friends_2024.junius_backend\\Friends_2024.junius_backend\\Season.cs",
+              "RelativeToolTip": "Friends_2024.junius_backend\\Season.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T17:39:56.714Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

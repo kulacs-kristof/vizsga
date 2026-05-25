@@ -1,0 +1,44 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model Egyuttes {
+  id       Int    @id @map("_id")
+  alapitva Int?
+  nev      String @unique
+
+  koncertek Koncert[]
+
+  @@map("egyuttesek")
+}
+
+model Koncert {
+  id         Int    @id @map("_id")
+  datum      String
+  egyuttesId Int
+  kapacitas  Int
+  varos      String
+
+  egyuttes   Egyuttes   @relation(fields: [egyuttesId], references: [id])
+  rendelesek Rendeles[]
+
+  @@index([egyuttesId])
+  @@map("koncertek")
+}
+
+model Rendeles {
+  id        Int    @id @map("_id")
+  db        Int
+  email     String
+  koncertId Int
+
+  koncert Koncert @relation(fields: [koncertId], references: [id])
+
+  @@map("rendelesek")
+}

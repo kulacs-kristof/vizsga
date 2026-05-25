@@ -1,0 +1,4 @@
+<q-page class="column items-center" style="font-family: serif">
+   <h3 style="font-weight: bold">Menhelyi kutyák</h3>
+   <q-btn flat label="Örökbefogadható kutyák" no-caps style="font-weight: bold" text-color="blue-8" />
+</q-page>

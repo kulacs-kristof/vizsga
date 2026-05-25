@@ -1,0 +1,20 @@
+# Entity Framwork
+
+## Szükséges NuGet csomagok
+- MySql.EntityFrameworkCore
+  
+  Tartalmazza:
+    - MySQL.Data
+    - Microsoft Entity Framework
+- Microsoft.EntityFrameworkCore.Tools
+  
+  Ügyelve a verziószámokra: egyezzen meg a *Microsoft Entity Framework* csomag verziószámával.
+
+## DB First megközelítés
+Adatbázis már létezik, és ehhez hozom létre a modell osztályokat
+
+Nuget Package console-ban futtatnadó parancs:
+```
+scaffold-dbcontext -Connection "Server=localhost;Database=student_work;uid=root;pwd=;" -Provider MySql.EntityFrameworkCore
+```
+A connection stringet természetesen a feladathoz kell igazítani.

@@ -1,0 +1,6 @@
+@Friends_2024.junius_backend_HostAddress = http://localhost:5016
+
+GET {{Friends_2024.junius_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

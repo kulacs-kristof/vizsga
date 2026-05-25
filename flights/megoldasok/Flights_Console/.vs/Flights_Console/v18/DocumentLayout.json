@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|c:\\users\\kulac\\desktop\\flights\\megoldasok\\flights_console\\flights_console\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|c:\\users\\kulac\\desktop\\flights\\megoldasok\\flights_console\\flights_console\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|c:\\users\\kulac\\desktop\\flights\\megoldasok\\flights_console\\flights_console\\files\\flights.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\files\\flights.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|c:\\users\\kulac\\desktop\\flights\\megoldasok\\flights_console\\flights_console\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|c:\\users\\kulac\\desktop\\flights\\megoldasok\\flights_console\\flights_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86CA1C2-4A75-4554-B540-7ABC685D20EA}|Flights_Console\\Flights_Console.csproj|solutionrelative:flights_console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Solution.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Solution.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Solution.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Solution.cs",
+              "RelativeToolTip": "Flights_Console\\Solution.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:20:22.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Flight.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Flight.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Flight.cs",
+              "RelativeToolTip": "Flights_Console\\Flight.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:20:22.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "flights.json",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Files\\flights.json",
+              "RelativeDocumentMoniker": "Flights_Console\\Files\\flights.json",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Files\\flights.json",
+              "RelativeToolTip": "Flights_Console\\Files\\flights.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T08:20:22.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Airline.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Airline.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Airline.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Airline.cs",
+              "RelativeToolTip": "Flights_Console\\Airline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:20:22.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Program.cs",
+              "RelativeDocumentMoniker": "Flights_Console\\Program.cs",
+              "ToolTip": "C:\\Users\\kulac\\Desktop\\flights\\megoldasok\\Flights_Console\\Flights_Console\\Program.cs",
+              "RelativeToolTip": "Flights_Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:20:22.426Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.exe
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\airlines.json
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\flights.json
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.deps.json
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.runtimeconfig.json
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.dll
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.pdb
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.GeneratedMSBuildEditorConfig.editorconfig
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfoInputs.cache
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfo.cs
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.csproj.CoreCompileInputs.cache
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.dll
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\refint\Flights_Console.dll
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.pdb
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.genruntimeconfig.cache
+D:\SULI\Vizsga\console\gyakorlas\Flights_Console\Flights_Console\obj\Debug\net8.0\ref\Flights_Console.dll

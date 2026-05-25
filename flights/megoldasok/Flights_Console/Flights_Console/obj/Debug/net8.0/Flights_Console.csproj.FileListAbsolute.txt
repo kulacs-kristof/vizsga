@@ -1,0 +1,32 @@
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.exe
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Files\airlines.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Files\flights.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.deps.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.runtimeconfig.json
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.pdb
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.GeneratedMSBuildEditorConfig.editorconfig
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfoInputs.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfo.cs
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.csproj.CoreCompileInputs.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\refint\Flights_Console.dll
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.pdb
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.genruntimeconfig.cache
+T:\Balogh Bence\13A\C#\2026.04.20_Flights_VizsgaDoga\Flights_Console\Flights_Console\obj\Debug\net8.0\ref\Flights_Console.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.exe
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Files\airlines.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Files\flights.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.deps.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.runtimeconfig.json
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\bin\Debug\net8.0\Flights_Console.pdb
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfoInputs.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.AssemblyInfo.cs
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.csproj.CoreCompileInputs.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\refint\Flights_Console.dll
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.pdb
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\Flights_Console.genruntimeconfig.cache
+C:\Users\kulac\Desktop\flights\megoldasok\Flights_Console\Flights_Console\obj\Debug\net8.0\ref\Flights_Console.dll
